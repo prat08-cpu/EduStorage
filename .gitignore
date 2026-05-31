@@ -1,0 +1,59 @@
+# =============================================
+# SECRETS — NEVER COMMIT THESE
+# =============================================
+edu_blockchain/node1/keystore/
+edu_blockchain/node2/keystore/
+edu_blockchain/node1/password.txt
+edu_blockchain/node2/password.txt
+node1/keystore/
+node2/keystore/
+node1/password.txt
+node2/password.txt
+
+# =============================================
+# BLOCKCHAIN CHAIN DATA (binary, large, local)
+# =============================================
+edu_blockchain/node1/geth/
+edu_blockchain/node2/geth/
+node1/geth/
+node2/geth/
+
+# =============================================
+# LOGS & RUNTIME FILES
+# =============================================
+*.log
+*.ipc
+*.rlp
+history
+
+# =============================================
+# NODE / JAVASCRIPT
+# =============================================
+node_modules/
+dist/
+build/
+.env
+.env.local
+.env.*.local
+
+# =============================================
+# HARDHAT ARTIFACTS (generated, reproducible)
+# =============================================
+hardhat/artifacts/
+hardhat/cache/
+hardhat/node_modules/
+
+# =============================================
+# FABRIC GENERATED DATA
+# =============================================
+fabric/channel-artifacts/
+fabric/crypto-config/
+fabric/production/
+
+# =============================================
+# SYSTEM FILES
+# =============================================
+.DS_Store
+Thumbs.db
+*.swp
+*.swofabric/fabric-samples/
